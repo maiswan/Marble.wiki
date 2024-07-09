@@ -26,10 +26,10 @@ This article refers to the `.json` configuration file. This file controls most o
 This section is an array literal. Each entry represents a team and has the following options:
 
 - **Name**
-  - Shown if it wins the game.
+  - Usage is up to the view implementation. `MarbleGameView` shows this value if the team wins.
 
 - **Color**
-  - The text color shown on console.
+  - Usage is up to the view implementation. `MarbleGameView` uses this color whenever the team is mentioned.
   - Must be one of the [ConsoleColor](https://learn.microsoft.com/en-us/dotnet/api/system.consolecolor?view=net-8.0) enum values.
 
 - **Population**
